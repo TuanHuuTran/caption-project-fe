@@ -236,7 +236,7 @@ import { useAuthStore } from "@/store/auth-store";
 import UserService from "@/services/profile-service";
 import { Profile } from "@/types/profile";
 
-export function Sidebar() {
+export default function Sidebar() {
   const { isAuthenticated } = useAuthStore();
   const [isCollapsed, setIsCollapsed] = useState(false);
   const [subscriptions, setSubscriptions] = useState<Profile[]>([]);
